@@ -18,9 +18,11 @@ MONO = "'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace"
 
 SEASONS = {
     "winter": {
-        "blobs": ("#3f5266", "#8fa9c0", "#5d6b7e"),
-        "colors": ("#ece4d4", "#dfe6ea", "#b9c7d2"),
-        "title": ("#c9d4dc", "#ece4d4", "#8fa9c0"),
+        "blobs": ("#2563eb", "#7dd3fc", "#38bdf8"),
+        "colors": ("#ffffff", "#e0f2fe", "#bae6fd"),
+        "title": ("#bae6fd", "#f0f9ff", "#7dd3fc"),
+        "bg": ("#0a1628", "#0f2440", "#0b1a30"),
+        "term": ("#0c1a2e", "#12243d"),
         "shape": "snow", "density": 1.6, "tag": "❄ winter", "bye": "stay warm",
     },
     "spring": {
@@ -60,12 +62,17 @@ def season_for(today: datetime.date) -> str:
 
 # ---------------------------------------------------------------- building blocks
 
+DEFAULT_BG = ("#0f0e0c", "#171410", "#101111")
+DEFAULT_TERM = ("#13120f", "#1b1915")
+
+
 def common_defs(cfg, w, h, rx):
     a, b, c = cfg["blobs"]
     t1, t2, t3 = cfg["title"]
+    g1, g2, g3 = cfg.get("bg", DEFAULT_BG)
     return f"""
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0f0e0c"/><stop offset="0.55" stop-color="#171410"/><stop offset="1" stop-color="#101111"/>
+      <stop offset="0" stop-color="{g1}"/><stop offset="0.55" stop-color="{g2}"/><stop offset="1" stop-color="{g3}"/>
     </linearGradient>
     <radialGradient id="blobA"><stop offset="0" stop-color="{a}" stop-opacity="0.38"/><stop offset="1" stop-color="{a}" stop-opacity="0"/></radialGradient>
     <radialGradient id="blobB"><stop offset="0" stop-color="{b}" stop-opacity="0.26"/><stop offset="1" stop-color="{b}" stop-opacity="0"/></radialGradient>
@@ -303,12 +310,12 @@ def terminal(cfg, season):
       <stop offset="0" stop-color="{t3}"/><stop offset=".5" stop-color="{t1}"/><stop offset="1" stop-color="{t3}"/>
     </linearGradient>"""
     body = f"""<g clip-path="url(#card)">
-    <rect width="{w}" height="{h}" fill="#13120f"/>
+    <rect width="{w}" height="{h}" fill="{cfg.get('term', DEFAULT_TERM)[0]}"/>
     {blobs(w, h, .35)}
     {particles(cfg, rng, w, h, 12, smin=.45, smax=.9, omin=.25, omax=.5)}
   </g>
   <rect x="1" y="1" width="{w - 2}" height="{h - 2}" rx="14" fill="none" stroke="url(#border)" stroke-width="2" class="glow"/>
-  <path d="M1 15a14 14 0 0 1 14-14h870a14 14 0 0 1 14 14v25H1z" fill="#1b1915"/>
+  <path d="M1 15a14 14 0 0 1 14-14h870a14 14 0 0 1 14 14v25H1z" fill="{cfg.get('term', DEFAULT_TERM)[1]}"/>
   <circle cx="26" cy="21" r="6.5" fill="#c9695c"/><circle cx="48" cy="21" r="6.5" fill="#d4a45a"/><circle cx="70" cy="21" r="6.5" fill="#8faa6a"/>
   <text x="450" y="26" text-anchor="middle" class="mono m" style="font-size:13px">aman — zsh — 90×24</text>
 
