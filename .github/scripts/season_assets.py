@@ -9,6 +9,7 @@ Writes: header.svg, divider.svg, terminal.svg, footer.svg,
 Usage: python season_assets.py [assets_dir]
 """
 import datetime
+import json
 import os
 import random
 import sys
@@ -23,6 +24,14 @@ SEASONS = {
         "title": ("#bae6fd", "#f0f9ff", "#7dd3fc"),
         "bg": ("#0a1628", "#0f2440", "#0b1a30"),
         "term": ("#0c1a2e", "#12243d"),
+        # data cards: INK, INK2, MUTED, FAINT, SURFACE, LINE
+        "bento": ("#e6f1fb", "#b4c6d8", "#7f93a8", "#4e627a", "#0f1f35", "#dbeafe"),
+        # 3D contribution graph (github-profile-3d-contrib settings)
+        "graph3d": {
+            "backgroundColor": "#0c1a2e", "foregroundColor": "#e0f2fe",
+            "strongColor": "#7dd3fc", "weakColor": "#7f93a8", "radarColor": "#38bdf8",
+            "contribColors": ["#13243b", "#1e3a5f", "#2563eb", "#38bdf8", "#bae6fd"],
+        },
         "shape": "snow", "density": 1.6, "tag": "❄ winter", "bye": "stay warm",
     },
     "spring": {
@@ -397,7 +406,8 @@ def bento_defs():
     </linearGradient>"""
 
 
-BENTO_CSS = f"""
+def bento_css():
+    return f"""
     .lbl {{ font: 500 11px {MONO}; fill: {MUTED}; letter-spacing: 1.6px; }}
     .sub {{ font: 400 13px {SANS}; fill: {MUTED}; }}
     .tick {{ font: 400 11px {MONO}; fill: {FAINT}; }}
@@ -540,7 +550,7 @@ def stats_card(cfg, season, st):
     <linearGradient id="heroFill" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="{acc}" stop-opacity=".22"/><stop offset="1" stop-color="{acc}" stop-opacity="0"/>
     </linearGradient>"""
-    return svg(w, h, "GitHub stats", defs, BENTO_CSS, "\n  ".join(parts), border=False)
+    return svg(w, h, "GitHub stats", defs, bento_css(), "\n  ".join(parts), border=False)
 
 
 def languages_card(cfg, season, st):
@@ -567,7 +577,7 @@ def languages_card(cfg, season, st):
       <rect x="{x}" y="{y + 18}" width="{colw:.1f}" height="4" rx="2" fill="{LINE}" fill-opacity=".07"/>
       <rect x="{x}" y="{y + 18}" width="0" height="4" rx="2" fill="{acc}">
         <animate attributeName="width" values="0;{max(full, 4):.1f}" dur="1.2s" begin="{d + .15:.2f}s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/></rect>"""))
-    return svg(w, h, "Languages", bento_defs(), BENTO_CSS, "\n  ".join(parts), border=False)
+    return svg(w, h, "Languages", bento_defs(), bento_css(), "\n  ".join(parts), border=False)
 
 
 ORBITS = [
@@ -610,7 +620,7 @@ def orbit_card(cfg, season):
   <circle cx="{cx}" cy="{cy}" r="34" fill="{SURFACE}" stroke="{LINE}" stroke-opacity=".14"/>
   <circle cx="{cx}" cy="{cy}" r="4" fill="{acc}"><animate attributeName="r" values="3;5;3" dur="3s" repeatCount="indefinite"/></circle>
   {"".join(rings)}"""
-    return svg(w, h, "Tech stack", bento_defs(), BENTO_CSS, body, border=False)
+    return svg(w, h, "Tech stack", bento_defs(), bento_css(), body, border=False)
 
 
 HIGHLIGHTS = [
@@ -633,7 +643,7 @@ def highlights_card(cfg, season):
       <text x="{x + 38}" y="42" class="lbl">{kind}</text>
       <text x="{x + 22}" y="{h - 52}" style="font: 600 22px {SANS}; letter-spacing: -.3px" fill="{INK}">{title}</text>
       <text x="{x + 22}" y="{h - 26}" class="sub">{sub}</text>"""))
-    return svg(w, h, "Highlights", bento_defs(), BENTO_CSS, "\n  ".join(parts), border=False)
+    return svg(w, h, "Highlights", bento_defs(), bento_css(), "\n  ".join(parts), border=False)
 
 SECTIONS = {
     "toolbox": "Toolbox",
@@ -642,8 +652,23 @@ SECTIONS = {
 }
 
 
+DEFAULT_BENTO = (INK, INK2, MUTED, FAINT, SURFACE, LINE)
+DEFAULT_GRAPH3D = {
+    "backgroundColor": "#13120f", "foregroundColor": "#ece4d4",
+    "strongColor": "#d9a441", "weakColor": "#8f877a", "radarColor": "#c56a3d",
+    "contribColors": ["#221f1a", "#4d3324", "#7e4528", "#b0592f", "#d9a441"],
+}
+
+
+def graph3d_settings(cfg):
+    return {"type": "normal", "fileName": "profile-custom.svg",
+            **cfg.get("graph3d", DEFAULT_GRAPH3D), "growingAnimation": True}
+
+
 def build_all(season):
+    global INK, INK2, MUTED, FAINT, SURFACE, LINE
     cfg = SEASONS[season]
+    INK, INK2, MUTED, FAINT, SURFACE, LINE = cfg.get("bento", DEFAULT_BENTO)
     files = {
         "header.svg": header(cfg, season),
         "divider.svg": divider(cfg, season),
@@ -671,3 +696,7 @@ if __name__ == "__main__":
         with open(os.path.join(out_dir, name), "w", encoding="utf-8") as f:
             f.write(content)
     print(f"wrote {n} files to {out_dir} ({season})")
+    # palette for the separate 3D-contribution workflow
+    with open(os.path.join(HERE, "..", "3d-settings.json"), "w", encoding="utf-8") as f:
+        json.dump(graph3d_settings(SEASONS[season]), f, indent=2)
+        f.write("\n")
