@@ -3,15 +3,15 @@
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0f0e0c"/><stop offset="0.55" stop-color="#171410"/><stop offset="1" stop-color="#101111"/>
     </linearGradient>
-    <radialGradient id="blobA"><stop offset="0" stop-color="#7a3427" stop-opacity="0.38"/><stop offset="1" stop-color="#7a3427" stop-opacity="0"/></radialGradient>
-    <radialGradient id="blobB"><stop offset="0" stop-color="#b8623a" stop-opacity="0.26"/><stop offset="1" stop-color="#b8623a" stop-opacity="0"/></radialGradient>
-    <radialGradient id="blobC"><stop offset="0" stop-color="#c99a3e" stop-opacity="0.24"/><stop offset="1" stop-color="#c99a3e" stop-opacity="0"/></radialGradient>
+    <radialGradient id="blobA"><stop offset="0" stop-color="#3f5266" stop-opacity="0.38"/><stop offset="1" stop-color="#3f5266" stop-opacity="0"/></radialGradient>
+    <radialGradient id="blobB"><stop offset="0" stop-color="#8fa9c0" stop-opacity="0.26"/><stop offset="1" stop-color="#8fa9c0" stop-opacity="0"/></radialGradient>
+    <radialGradient id="blobC"><stop offset="0" stop-color="#5d6b7e" stop-opacity="0.24"/><stop offset="1" stop-color="#5d6b7e" stop-opacity="0"/></radialGradient>
     <linearGradient id="title" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0" spreadMethod="repeat">
-      <stop offset="0" stop-color="#d9a441"/><stop offset="0.5" stop-color="#ece4d4"/><stop offset="1" stop-color="#c56a3d"/>
+      <stop offset="0" stop-color="#c9d4dc"/><stop offset="0.5" stop-color="#ece4d4"/><stop offset="1" stop-color="#8fa9c0"/>
       <animateTransform attributeName="gradientTransform" type="translate" values="0 0;1200 0" dur="8s" repeatCount="indefinite"/>
     </linearGradient>
     <linearGradient id="edge" x1="0" x2="1">
-      <stop offset="0" stop-color="#d9a441" stop-opacity="0"/><stop offset="0.5" stop-color="#c56a3d"/><stop offset="1" stop-color="#d9a441" stop-opacity="0"/>
+      <stop offset="0" stop-color="#c9d4dc" stop-opacity="0"/><stop offset="0.5" stop-color="#8fa9c0"/><stop offset="1" stop-color="#c9d4dc" stop-opacity="0"/>
     </linearGradient>
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
       <path d="M40 0H0V40" fill="none" stroke="#ece4d4" stroke-opacity="0.035"/>
@@ -42,72 +42,84 @@
     <ellipse cx="636" cy="170" rx="264" ry="85" fill="url(#blobC)">
       <animate attributeName="cx" values="636;516;756;636" dur="16s" repeatCount="indefinite"/>
     </ellipse></g>
-    <g><animateTransform attributeName="transform" type="translate" values="97 -30; 115 85; 88 200" dur="12.5s" begin="-0.2s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="rotate" values="0;360" dur="5.1s" repeatCount="indefinite"/><use href="#leaf" style="color:#8a3b2e" opacity="0.59" transform="scale(1.10)"/></g></g>
-    <g><animateTransform attributeName="transform" type="translate" values="133 -30; 174 85; 113 200" dur="17.3s" begin="-11.2s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="rotate" values="0;360" dur="7.1s" repeatCount="indefinite"/><use href="#leaf" style="color:#8a3b2e" opacity="0.94" transform="scale(0.69)"/></g></g>
-    <g><animateTransform attributeName="transform" type="translate" values="1078 -30; 1041 85; 1097 200" dur="17.0s" begin="-6.8s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="rotate" values="360;0" dur="6.8s" repeatCount="indefinite"/><use href="#leaf" style="color:#d9a441" opacity="0.81" transform="scale(0.94)"/></g></g>
-    <g><animateTransform attributeName="transform" type="translate" values="1071 -30; 1034 85; 1090 200" dur="14.1s" begin="-5.3s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="rotate" values="0;360" dur="7.5s" repeatCount="indefinite"/><use href="#leaf" style="color:#c56a3d" opacity="0.56" transform="scale(1.04)"/></g></g>
-    <g><animateTransform attributeName="transform" type="translate" values="322 -30; 303 85; 332 200" dur="13.7s" begin="-4.0s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="rotate" values="0;360" dur="5.5s" repeatCount="indefinite"/><use href="#leaf" style="color:#c56a3d" opacity="0.88" transform="scale(0.79)"/></g></g>
-    <g><animateTransform attributeName="transform" type="translate" values="429 -30; 390 85; 448 200" dur="11.2s" begin="-4.4s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="rotate" values="360;0" dur="3.0s" repeatCount="indefinite"/><use href="#leaf" style="color:#d9a441" opacity="0.68" transform="scale(1.06)"/></g></g>
-    <g><animateTransform attributeName="transform" type="translate" values="949 -30; 931 85; 958 200" dur="10.7s" begin="-7.1s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="rotate" values="0;360" dur="7.2s" repeatCount="indefinite"/><use href="#leaf" style="color:#b98a3e" opacity="0.62" transform="scale(0.64)"/></g></g>
-    <g><animateTransform attributeName="transform" type="translate" values="290 -30; 261 85; 305 200" dur="9.5s" begin="-3.9s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="rotate" values="0;360" dur="7.0s" repeatCount="indefinite"/><use href="#leaf" style="color:#c56a3d" opacity="0.65" transform="scale(1.06)"/></g></g>
-    <g><animateTransform attributeName="transform" type="translate" values="642 -30; 599 85; 664 200" dur="16.3s" begin="-14.5s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="rotate" values="0;360" dur="7.6s" repeatCount="indefinite"/><use href="#leaf" style="color:#a8552f" opacity="0.63" transform="scale(0.69)"/></g></g>
-    <g><animateTransform attributeName="transform" type="translate" values="198 -30; 219 85; 187 200" dur="18.0s" begin="-0.3s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="rotate" values="0;360" dur="3.2s" repeatCount="indefinite"/><use href="#leaf" style="color:#a8552f" opacity="0.92" transform="scale(1.01)"/></g></g>
-    <g><animateTransform attributeName="transform" type="translate" values="226 -30; 247 85; 216 200" dur="9.5s" begin="-4.3s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="rotate" values="0;360" dur="7.5s" repeatCount="indefinite"/><use href="#leaf" style="color:#c56a3d" opacity="0.75" transform="scale(0.72)"/></g></g>
-    <g><animateTransform attributeName="transform" type="translate" values="246 -30; 224 85; 256 200" dur="13.5s" begin="-8.6s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="rotate" values="0;360" dur="7.0s" repeatCount="indefinite"/><use href="#leaf" style="color:#d9a441" opacity="0.86" transform="scale(0.55)"/></g></g>
-    <g><animateTransform attributeName="transform" type="translate" values="562 -30; 595 85; 546 200" dur="13.3s" begin="-2.8s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="rotate" values="0;360" dur="5.9s" repeatCount="indefinite"/><use href="#leaf" style="color:#b98a3e" opacity="0.83" transform="scale(0.76)"/></g></g>
-    <g><animateTransform attributeName="transform" type="translate" values="372 -30; 392 85; 362 200" dur="13.9s" begin="-0.8s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="rotate" values="360;0" dur="4.1s" repeatCount="indefinite"/><use href="#leaf" style="color:#c56a3d" opacity="0.76" transform="scale(0.68)"/></g></g>
-    <g><animateTransform attributeName="transform" type="translate" values="258 -30; 217 85; 279 200" dur="17.1s" begin="-6.2s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="rotate" values="360;0" dur="3.6s" repeatCount="indefinite"/><use href="#leaf" style="color:#c56a3d" opacity="0.71" transform="scale(0.97)"/></g></g>
-    <g><animateTransform attributeName="transform" type="translate" values="432 -30; 466 85; 415 200" dur="15.0s" begin="-12.5s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="rotate" values="0;360" dur="6.0s" repeatCount="indefinite"/><use href="#leaf" style="color:#8a3b2e" opacity="0.86" transform="scale(0.64)"/></g></g>
-    <g><animateTransform attributeName="transform" type="translate" values="611 -30; 578 85; 627 200" dur="11.6s" begin="-5.9s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="rotate" values="0;360" dur="6.0s" repeatCount="indefinite"/><use href="#leaf" style="color:#8a3b2e" opacity="0.93" transform="scale(1.09)"/></g></g>
-    <g><animateTransform attributeName="transform" type="translate" values="328 -30; 306 85; 339 200" dur="12.9s" begin="-0.5s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="rotate" values="360;0" dur="7.7s" repeatCount="indefinite"/><use href="#leaf" style="color:#8a3b2e" opacity="0.63" transform="scale(0.94)"/></g></g>
-    <use href="#leaf" style="color:#d9a441" opacity="0.53" transform="translate(22 160) rotate(102) scale(0.60)"/>
-    <use href="#leaf" style="color:#d9a441" opacity="0.45" transform="translate(41 161) rotate(60) scale(0.54)"/>
-    <use href="#leaf" style="color:#a8552f" opacity="0.68" transform="translate(69 156) rotate(254) scale(0.89)"/>
-    <use href="#leaf" style="color:#c56a3d" opacity="0.70" transform="translate(90 158) rotate(189) scale(0.65)"/>
-    <use href="#leaf" style="color:#c56a3d" opacity="0.58" transform="translate(126 164) rotate(34) scale(0.53)"/>
-    <use href="#leaf" style="color:#a8552f" opacity="0.71" transform="translate(147 158) rotate(215) scale(0.77)"/>
-    <use href="#leaf" style="color:#8a3b2e" opacity="0.84" transform="translate(166 158) rotate(339) scale(0.85)"/>
-    <use href="#leaf" style="color:#b98a3e" opacity="0.66" transform="translate(204 159) rotate(145) scale(0.79)"/>
-    <use href="#leaf" style="color:#8a3b2e" opacity="0.76" transform="translate(221 158) rotate(210) scale(0.74)"/>
-    <use href="#leaf" style="color:#b98a3e" opacity="0.51" transform="translate(255 158) rotate(314) scale(0.61)"/>
-    <use href="#leaf" style="color:#b98a3e" opacity="0.80" transform="translate(268 158) rotate(319) scale(0.87)"/>
-    <use href="#leaf" style="color:#d9a441" opacity="0.72" transform="translate(297 157) rotate(317) scale(0.78)"/>
-    <use href="#leaf" style="color:#b98a3e" opacity="0.67" transform="translate(332 163) rotate(210) scale(0.74)"/>
-    <use href="#leaf" style="color:#8a3b2e" opacity="0.63" transform="translate(354 160) rotate(93) scale(0.58)"/>
-    <use href="#leaf" style="color:#b98a3e" opacity="0.55" transform="translate(386 165) rotate(338) scale(0.77)"/>
-    <use href="#leaf" style="color:#c56a3d" opacity="0.46" transform="translate(404 164) rotate(28) scale(0.81)"/>
-    <use href="#leaf" style="color:#8a3b2e" opacity="0.68" transform="translate(435 157) rotate(219) scale(0.50)"/>
-    <use href="#leaf" style="color:#d9a441" opacity="0.69" transform="translate(461 164) rotate(338) scale(0.63)"/>
-    <use href="#leaf" style="color:#b98a3e" opacity="0.64" transform="translate(489 160) rotate(185) scale(0.69)"/>
-    <use href="#leaf" style="color:#8a3b2e" opacity="0.49" transform="translate(506 157) rotate(283) scale(0.80)"/>
-    <use href="#leaf" style="color:#8a3b2e" opacity="0.67" transform="translate(537 160) rotate(67) scale(0.58)"/>
-    <use href="#leaf" style="color:#a8552f" opacity="0.75" transform="translate(556 165) rotate(240) scale(0.73)"/>
-    <use href="#leaf" style="color:#8a3b2e" opacity="0.65" transform="translate(579 159) rotate(262) scale(0.64)"/>
-    <use href="#leaf" style="color:#c56a3d" opacity="0.70" transform="translate(608 165) rotate(261) scale(0.71)"/>
-    <use href="#leaf" style="color:#c56a3d" opacity="0.62" transform="translate(635 165) rotate(68) scale(0.70)"/>
-    <use href="#leaf" style="color:#8a3b2e" opacity="0.79" transform="translate(671 160) rotate(212) scale(0.73)"/>
-    <use href="#leaf" style="color:#d9a441" opacity="0.55" transform="translate(683 162) rotate(283) scale(0.72)"/>
-    <use href="#leaf" style="color:#a8552f" opacity="0.77" transform="translate(718 158) rotate(91) scale(0.74)"/>
-    <use href="#leaf" style="color:#b98a3e" opacity="0.83" transform="translate(745 160) rotate(319) scale(0.59)"/>
-    <use href="#leaf" style="color:#d9a441" opacity="0.78" transform="translate(764 161) rotate(282) scale(0.79)"/>
-    <use href="#leaf" style="color:#d9a441" opacity="0.48" transform="translate(798 156) rotate(230) scale(0.79)"/>
-    <use href="#leaf" style="color:#d9a441" opacity="0.76" transform="translate(817 156) rotate(234) scale(0.75)"/>
-    <use href="#leaf" style="color:#d9a441" opacity="0.78" transform="translate(849 159) rotate(241) scale(0.75)"/>
-    <use href="#leaf" style="color:#d9a441" opacity="0.58" transform="translate(877 166) rotate(28) scale(0.69)"/>
-    <use href="#leaf" style="color:#c56a3d" opacity="0.76" transform="translate(896 156) rotate(222) scale(0.63)"/>
-    <use href="#leaf" style="color:#c56a3d" opacity="0.51" transform="translate(927 160) rotate(326) scale(0.80)"/>
-    <use href="#leaf" style="color:#c56a3d" opacity="0.76" transform="translate(948 158) rotate(203) scale(0.72)"/>
-    <use href="#leaf" style="color:#b98a3e" opacity="0.57" transform="translate(978 161) rotate(16) scale(0.83)"/>
-    <use href="#leaf" style="color:#d9a441" opacity="0.59" transform="translate(1010 156) rotate(211) scale(0.61)"/>
-    <use href="#leaf" style="color:#c56a3d" opacity="0.81" transform="translate(1025 159) rotate(172) scale(0.80)"/>
-    <use href="#leaf" style="color:#b98a3e" opacity="0.55" transform="translate(1053 159) rotate(313) scale(0.58)"/>
-    <use href="#leaf" style="color:#d9a441" opacity="0.80" transform="translate(1080 157) rotate(312) scale(0.53)"/>
-    <use href="#leaf" style="color:#c56a3d" opacity="0.78" transform="translate(1099 161) rotate(116) scale(0.80)"/>
-    <use href="#leaf" style="color:#d9a441" opacity="0.51" transform="translate(1137 158) rotate(51) scale(0.57)"/>
-    <use href="#leaf" style="color:#d9a441" opacity="0.77" transform="translate(1152 165) rotate(296) scale(0.83)"/>
-    <use href="#leaf" style="color:#b98a3e" opacity="0.56" transform="translate(1190 159) rotate(229) scale(0.88)"/>
+    <g><animateTransform attributeName="transform" type="translate" values="1059 -30; 1085 85; 1046 200" dur="13.2s" begin="-2.3s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="rotate" values="360;0" dur="4.9s" repeatCount="indefinite"/><use href="#snow" style="color:#dfe6ea" opacity="0.76" transform="scale(0.51)"/></g></g>
+    <g><animateTransform attributeName="transform" type="translate" values="11 -30; -23 85; 28 200" dur="11.1s" begin="-9.4s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="rotate" values="0;360" dur="6.5s" repeatCount="indefinite"/><use href="#snow" style="color:#dfe6ea" opacity="0.77" transform="scale(1.00)"/></g></g>
+    <g><animateTransform attributeName="transform" type="translate" values="645 -30; 661 85; 636 200" dur="15.0s" begin="-4.8s" repeatCount="indefinite"/><circle r="2.2" fill="#b9c7d2" opacity="0.88"/></g>
+    <g><animateTransform attributeName="transform" type="translate" values="540 -30; 582 85; 519 200" dur="12.0s" begin="-11.5s" repeatCount="indefinite"/><circle r="2.4" fill="#dfe6ea" opacity="0.57"/></g>
+    <g><animateTransform attributeName="transform" type="translate" values="62 -30; 41 85; 72 200" dur="14.7s" begin="-8.5s" repeatCount="indefinite"/><circle r="1.7" fill="#dfe6ea" opacity="0.59"/></g>
+    <g><animateTransform attributeName="transform" type="translate" values="623 -30; 646 85; 611 200" dur="14.7s" begin="-6.2s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="rotate" values="360;0" dur="6.4s" repeatCount="indefinite"/><use href="#snow" style="color:#dfe6ea" opacity="0.60" transform="scale(0.83)"/></g></g>
+    <g><animateTransform attributeName="transform" type="translate" values="496 -30; 475 85; 507 200" dur="14.8s" begin="-5.5s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="rotate" values="360;0" dur="7.6s" repeatCount="indefinite"/><use href="#snow" style="color:#dfe6ea" opacity="0.58" transform="scale(1.02)"/></g></g>
+    <g><animateTransform attributeName="transform" type="translate" values="47 -30; 15 85; 64 200" dur="13.2s" begin="-12.8s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="rotate" values="0;360" dur="4.6s" repeatCount="indefinite"/><use href="#snow" style="color:#dfe6ea" opacity="0.57" transform="scale(1.07)"/></g></g>
+    <g><animateTransform attributeName="transform" type="translate" values="210 -30; 193 85; 218 200" dur="15.3s" begin="-12.4s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="rotate" values="0;360" dur="4.9s" repeatCount="indefinite"/><use href="#snow" style="color:#b9c7d2" opacity="0.70" transform="scale(1.03)"/></g></g>
+    <g><animateTransform attributeName="transform" type="translate" values="554 -30; 579 85; 542 200" dur="14.4s" begin="-3.2s" repeatCount="indefinite"/><circle r="1.6" fill="#ece4d4" opacity="0.75"/></g>
+    <g><animateTransform attributeName="transform" type="translate" values="1087 -30; 1066 85; 1097 200" dur="10.3s" begin="-3.1s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="rotate" values="360;0" dur="6.9s" repeatCount="indefinite"/><use href="#snow" style="color:#b9c7d2" opacity="0.90" transform="scale(1.04)"/></g></g>
+    <g><animateTransform attributeName="transform" type="translate" values="251 -30; 296 85; 228 200" dur="16.1s" begin="-9.4s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="rotate" values="360;0" dur="7.0s" repeatCount="indefinite"/><use href="#snow" style="color:#b9c7d2" opacity="0.63" transform="scale(0.89)"/></g></g>
+    <g><animateTransform attributeName="transform" type="translate" values="35 -30; -1 85; 52 200" dur="17.0s" begin="-10.7s" repeatCount="indefinite"/><circle r="2.1" fill="#b9c7d2" opacity="0.88"/></g>
+    <g><animateTransform attributeName="transform" type="translate" values="958 -30; 940 85; 967 200" dur="13.0s" begin="-8.1s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="rotate" values="360;0" dur="5.5s" repeatCount="indefinite"/><use href="#snow" style="color:#b9c7d2" opacity="0.92" transform="scale(0.90)"/></g></g>
+    <g><animateTransform attributeName="transform" type="translate" values="1150 -30; 1127 85; 1161 200" dur="17.5s" begin="-4.7s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="rotate" values="360;0" dur="5.4s" repeatCount="indefinite"/><use href="#snow" style="color:#dfe6ea" opacity="0.80" transform="scale(0.88)"/></g></g>
+    <g><animateTransform attributeName="transform" type="translate" values="730 -30; 691 85; 750 200" dur="11.3s" begin="-9.2s" repeatCount="indefinite"/><circle r="2.2" fill="#dfe6ea" opacity="0.85"/></g>
+    <g><animateTransform attributeName="transform" type="translate" values="831 -30; 810 85; 841 200" dur="14.7s" begin="-12.4s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="rotate" values="360;0" dur="3.7s" repeatCount="indefinite"/><use href="#snow" style="color:#b9c7d2" opacity="0.85" transform="scale(0.79)"/></g></g>
+    <g><animateTransform attributeName="transform" type="translate" values="202 -30; 226 85; 190 200" dur="15.9s" begin="-1.4s" repeatCount="indefinite"/><circle r="2.0" fill="#dfe6ea" opacity="0.87"/></g>
+    <g><animateTransform attributeName="transform" type="translate" values="62 -30; 92 85; 47 200" dur="9.6s" begin="-5.0s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="rotate" values="0;360" dur="4.4s" repeatCount="indefinite"/><use href="#snow" style="color:#dfe6ea" opacity="0.71" transform="scale(0.68)"/></g></g>
+    <g><animateTransform attributeName="transform" type="translate" values="1164 -30; 1205 85; 1144 200" dur="12.8s" begin="-3.9s" repeatCount="indefinite"/><circle r="1.9" fill="#b9c7d2" opacity="0.75"/></g>
+    <g><animateTransform attributeName="transform" type="translate" values="208 -30; 173 85; 225 200" dur="13.8s" begin="-11.1s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="rotate" values="0;360" dur="7.0s" repeatCount="indefinite"/><use href="#snow" style="color:#dfe6ea" opacity="0.92" transform="scale(0.90)"/></g></g>
+    <g><animateTransform attributeName="transform" type="translate" values="545 -30; 589 85; 523 200" dur="10.0s" begin="-6.8s" repeatCount="indefinite"/><circle r="1.7" fill="#ece4d4" opacity="0.55"/></g>
+    <g><animateTransform attributeName="transform" type="translate" values="23 -30; -18 85; 44 200" dur="13.8s" begin="-7.2s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="rotate" values="0;360" dur="5.6s" repeatCount="indefinite"/><use href="#snow" style="color:#dfe6ea" opacity="0.68" transform="scale(0.79)"/></g></g>
+    <g><animateTransform attributeName="transform" type="translate" values="437 -30; 395 85; 458 200" dur="16.7s" begin="-1.6s" repeatCount="indefinite"/><circle r="2.1" fill="#b9c7d2" opacity="0.89"/></g>
+    <g><animateTransform attributeName="transform" type="translate" values="814 -30; 850 85; 796 200" dur="14.2s" begin="-5.1s" repeatCount="indefinite"/><circle r="2.4" fill="#ece4d4" opacity="0.62"/></g>
+    <g><animateTransform attributeName="transform" type="translate" values="828 -30; 810 85; 837 200" dur="14.5s" begin="-4.9s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="rotate" values="360;0" dur="3.0s" repeatCount="indefinite"/><use href="#snow" style="color:#ece4d4" opacity="0.86" transform="scale(0.87)"/></g></g>
+    <g><animateTransform attributeName="transform" type="translate" values="46 -30; 66 85; 36 200" dur="10.1s" begin="-2.9s" repeatCount="indefinite"/><circle r="2.0" fill="#ece4d4" opacity="0.59"/></g>
+    <g><animateTransform attributeName="transform" type="translate" values="904 -30; 941 85; 886 200" dur="13.3s" begin="-5.4s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="rotate" values="360;0" dur="4.0s" repeatCount="indefinite"/><use href="#snow" style="color:#dfe6ea" opacity="0.71" transform="scale(0.93)"/></g></g>
+    <g><animateTransform attributeName="transform" type="translate" values="933 -30; 978 85; 911 200" dur="15.8s" begin="-2.2s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="rotate" values="0;360" dur="6.2s" repeatCount="indefinite"/><use href="#snow" style="color:#b9c7d2" opacity="0.90" transform="scale(0.64)"/></g></g>
+    <path d="M0 170 L0 160 L60 154 L120 148 L180 160 L240 154 L300 148 L360 160 L420 154 L480 148 L540 160 L600 154 L660 148 L720 160 L780 154 L840 148 L900 160 L960 154 L1020 148 L1080 160 L1140 154 L1200 148 L1200 170Z" fill="#e0f2fe" opacity=".18"/>
+    <circle cx="15" cy="158" r="1.9" fill="#ffffff" opacity=".5"/>
+    <circle cx="40" cy="163" r="1.2" fill="#ffffff" opacity=".5"/>
+    <circle cx="73" cy="165" r="2.3" fill="#ffffff" opacity=".5"/>
+    <circle cx="90" cy="162" r="2.3" fill="#ffffff" opacity=".5"/>
+    <circle cx="113" cy="160" r="2.2" fill="#ffffff" opacity=".5"/>
+    <circle cx="144" cy="165" r="2.4" fill="#ffffff" opacity=".5"/>
+    <circle cx="166" cy="161" r="2.1" fill="#ffffff" opacity=".5"/>
+    <circle cx="203" cy="158" r="2.2" fill="#ffffff" opacity=".5"/>
+    <circle cx="222" cy="162" r="1.8" fill="#ffffff" opacity=".5"/>
+    <circle cx="251" cy="157" r="1.3" fill="#ffffff" opacity=".5"/>
+    <circle cx="267" cy="165" r="1.4" fill="#ffffff" opacity=".5"/>
+    <circle cx="298" cy="161" r="2.2" fill="#ffffff" opacity=".5"/>
+    <circle cx="322" cy="160" r="1.6" fill="#ffffff" opacity=".5"/>
+    <circle cx="350" cy="156" r="1.3" fill="#ffffff" opacity=".5"/>
+    <circle cx="385" cy="161" r="1.1" fill="#ffffff" opacity=".5"/>
+    <circle cx="411" cy="162" r="1.3" fill="#ffffff" opacity=".5"/>
+    <circle cx="422" cy="156" r="2.1" fill="#ffffff" opacity=".5"/>
+    <circle cx="448" cy="161" r="1.1" fill="#ffffff" opacity=".5"/>
+    <circle cx="484" cy="164" r="1.7" fill="#ffffff" opacity=".5"/>
+    <circle cx="515" cy="161" r="2.3" fill="#ffffff" opacity=".5"/>
+    <circle cx="528" cy="157" r="2.0" fill="#ffffff" opacity=".5"/>
+    <circle cx="567" cy="166" r="1.8" fill="#ffffff" opacity=".5"/>
+    <circle cx="582" cy="158" r="1.3" fill="#ffffff" opacity=".5"/>
+    <circle cx="614" cy="159" r="2.4" fill="#ffffff" opacity=".5"/>
+    <circle cx="637" cy="157" r="2.0" fill="#ffffff" opacity=".5"/>
+    <circle cx="663" cy="161" r="1.3" fill="#ffffff" opacity=".5"/>
+    <circle cx="696" cy="156" r="1.8" fill="#ffffff" opacity=".5"/>
+    <circle cx="710" cy="160" r="1.7" fill="#ffffff" opacity=".5"/>
+    <circle cx="742" cy="161" r="2.0" fill="#ffffff" opacity=".5"/>
+    <circle cx="767" cy="159" r="1.5" fill="#ffffff" opacity=".5"/>
+    <circle cx="791" cy="157" r="1.7" fill="#ffffff" opacity=".5"/>
+    <circle cx="818" cy="161" r="1.5" fill="#ffffff" opacity=".5"/>
+    <circle cx="848" cy="162" r="1.2" fill="#ffffff" opacity=".5"/>
+    <circle cx="866" cy="157" r="2.4" fill="#ffffff" opacity=".5"/>
+    <circle cx="899" cy="161" r="1.8" fill="#ffffff" opacity=".5"/>
+    <circle cx="924" cy="164" r="1.7" fill="#ffffff" opacity=".5"/>
+    <circle cx="945" cy="158" r="2.5" fill="#ffffff" opacity=".5"/>
+    <circle cx="969" cy="160" r="1.4" fill="#ffffff" opacity=".5"/>
+    <circle cx="1001" cy="162" r="2.4" fill="#ffffff" opacity=".5"/>
+    <circle cx="1029" cy="158" r="1.8" fill="#ffffff" opacity=".5"/>
+    <circle cx="1062" cy="163" r="2.1" fill="#ffffff" opacity=".5"/>
+    <circle cx="1081" cy="163" r="1.8" fill="#ffffff" opacity=".5"/>
+    <circle cx="1112" cy="159" r="2.3" fill="#ffffff" opacity=".5"/>
+    <circle cx="1137" cy="160" r="1.4" fill="#ffffff" opacity=".5"/>
+    <circle cx="1158" cy="158" r="2.2" fill="#ffffff" opacity=".5"/>
+    <circle cx="1183" cy="156" r="1.9" fill="#ffffff" opacity=".5"/>
     <text class="t" x="600" y="78" text-anchor="middle" fill="url(#title)">Thanks for visiting!</text>
-    <text class="s" x="600" y="108" text-anchor="middle">🍁 autumn · falling for good code</text>
+    <text class="s" x="600" y="108" text-anchor="middle">❄ winter · stay warm</text>
   </g>
   <rect x="0.5" y="0.5" width="1199" height="169" rx="22" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
 </svg>
