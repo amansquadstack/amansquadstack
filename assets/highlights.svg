@@ -11,22 +11,22 @@
     .h2 { font: 600 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #ece4d4; letter-spacing: -.1px; }
   </style>
   <g opacity="0" transform="translate(0 10)"><animate attributeName="opacity" values="0;1" dur=".6s" begin="0.15s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 10;0 0" dur=".7s" begin="0.15s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/><rect x="0.0" y="0" width="289.5" height="168" rx="16" fill="#161512"/><rect x="0.0" y="0" width="289.5" height="168" rx="16" fill="url(#sheen)"/><rect x="0.5" y="0.5" width="288.5" height="167" rx="16" fill="none" stroke="#ece4d4" stroke-opacity=".09"/>
-      <circle cx="26.0" cy="38" r="3.5" fill="#8fa9c0"/>
+      <circle cx="26.0" cy="38" r="3.5" fill="#7dd3fc"/>
       <text x="38.0" y="42" class="lbl">HACKATHON</text>
       <text x="22.0" y="116" style="font: 600 22px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; letter-spacing: -.3px" fill="#ece4d4">Innohacks</text>
       <text x="22.0" y="142" class="sub">Winner, out of 100+ teams</text></g>
   <g opacity="0" transform="translate(0 10)"><animate attributeName="opacity" values="0;1" dur=".6s" begin="0.27s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 10;0 0" dur=".7s" begin="0.27s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/><rect x="303.5" y="0" width="289.5" height="168" rx="16" fill="#161512"/><rect x="303.5" y="0" width="289.5" height="168" rx="16" fill="url(#sheen)"/><rect x="304.0" y="0.5" width="288.5" height="167" rx="16" fill="none" stroke="#ece4d4" stroke-opacity=".09"/>
-      <circle cx="329.5" cy="38" r="3.5" fill="#8fa9c0"/>
+      <circle cx="329.5" cy="38" r="3.5" fill="#7dd3fc"/>
       <text x="341.5" y="42" class="lbl">RESEARCH</text>
       <text x="325.5" y="116" style="font: 600 22px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; letter-spacing: -.3px" fill="#ece4d4">IIT Bombay</text>
       <text x="325.5" y="142" class="sub">Yoga × logical thinking study</text></g>
   <g opacity="0" transform="translate(0 10)"><animate attributeName="opacity" values="0;1" dur=".6s" begin="0.39s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 10;0 0" dur=".7s" begin="0.39s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/><rect x="607.0" y="0" width="289.5" height="168" rx="16" fill="#161512"/><rect x="607.0" y="0" width="289.5" height="168" rx="16" fill="url(#sheen)"/><rect x="607.5" y="0.5" width="288.5" height="167" rx="16" fill="none" stroke="#ece4d4" stroke-opacity=".09"/>
-      <circle cx="633.0" cy="38" r="3.5" fill="#8fa9c0"/>
+      <circle cx="633.0" cy="38" r="3.5" fill="#7dd3fc"/>
       <text x="645.0" y="42" class="lbl">AWARD</text>
       <text x="629.0" y="116" style="font: 600 22px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; letter-spacing: -.3px" fill="#ece4d4">Delhi Govt.</text>
       <text x="629.0" y="142" class="sub">Excellence in Education award</text></g>
   <g opacity="0" transform="translate(0 10)"><animate attributeName="opacity" values="0;1" dur=".6s" begin="0.51s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 10;0 0" dur=".7s" begin="0.51s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/><rect x="910.5" y="0" width="289.5" height="168" rx="16" fill="#161512"/><rect x="910.5" y="0" width="289.5" height="168" rx="16" fill="url(#sheen)"/><rect x="911.0" y="0.5" width="288.5" height="167" rx="16" fill="none" stroke="#ece4d4" stroke-opacity=".09"/>
-      <circle cx="936.5" cy="38" r="3.5" fill="#8fa9c0"/>
+      <circle cx="936.5" cy="38" r="3.5" fill="#7dd3fc"/>
       <text x="948.5" y="42" class="lbl">TEACHING</text>
       <text x="932.5" y="116" style="font: 600 22px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; letter-spacing: -.3px" fill="#ece4d4">Chegg SME</text>
       <text x="932.5" y="142" class="sub">100+ problems solved</text></g>

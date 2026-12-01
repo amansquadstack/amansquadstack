@@ -7,7 +7,7 @@
   <style>
   </style>
   <rect x="0" y="0" width="1200" height="64" rx="16" fill="#161512"/><rect x="0" y="0" width="1200" height="64" rx="16" fill="url(#sheen)"/><rect x="0.5" y="0.5" width="1199" height="63" rx="16" fill="none" stroke="#ece4d4" stroke-opacity=".09"/>
-  <g opacity="0" transform="translate(0 10)"><animate attributeName="opacity" values="0;1" dur=".6s" begin="0.05s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 10;0 0" dur=".7s" begin="0.05s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/><text x="28" y="39" style="font: 500 12px 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; letter-spacing: 1.5px" fill="#8fa9c0">02</text>
+  <g opacity="0" transform="translate(0 10)"><animate attributeName="opacity" values="0;1" dur=".6s" begin="0.05s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 10;0 0" dur=".7s" begin="0.05s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/><text x="28" y="39" style="font: 500 12px 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; letter-spacing: 1.5px" fill="#7dd3fc">02</text>
     <text x="60" y="40" style="font: 600 20px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; letter-spacing: -.2px" fill="#ece4d4">Highlights</text>
     <rect x="194" y="32" width="978" height="1" fill="#ece4d4" fill-opacity=".09"/></g>
 </svg>

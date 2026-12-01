@@ -13,7 +13,7 @@
   <rect x="0" y="0" width="1200" height="620" rx="20" fill="#161512"/><rect x="0" y="0" width="1200" height="620" rx="20" fill="url(#sheen)"/><rect x="0.5" y="0.5" width="1199" height="619" rx="20" fill="none" stroke="#ece4d4" stroke-opacity=".09"/>
   <text x="32" y="48" class="lbl">24 TOOLS I SHIP WITH</text>
   <circle cx="600.0" cy="310.0" r="34" fill="#161512" stroke="#ece4d4" stroke-opacity=".14"/>
-  <circle cx="600.0" cy="310.0" r="4" fill="#8fa9c0"><animate attributeName="r" values="3;5;3" dur="3s" repeatCount="indefinite"/></circle>
+  <circle cx="600.0" cy="310.0" r="4" fill="#7dd3fc"><animate attributeName="r" values="3;5;3" dur="3s" repeatCount="indefinite"/></circle>
   <circle cx="600.0" cy="310.0" r="110" fill="none" stroke="#ece4d4" stroke-opacity=".08"/>
       <g><animateTransform attributeName="transform" type="rotate" values="0 600.0 310.0;360 600.0 310.0" dur="34s" repeatCount="indefinite"/>
         <g transform="translate(490.1 305.1)"><g transform="scale(0)">
