@@ -5,48 +5,48 @@
     </linearGradient>
   </defs>
   <style>
-    .lbl { font: 500 11px 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #8a8274; letter-spacing: 1.6px; }
-    .sub { font: 400 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #8a8274; }
-    .tick { font: 400 11px 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #5c564d; }
-    .h2 { font: 600 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #ece4d4; letter-spacing: -.1px; }
+    .lbl { font: 500 11px 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #7f93a8; letter-spacing: 1.6px; }
+    .sub { font: 400 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #7f93a8; }
+    .tick { font: 400 11px 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #4e627a; }
+    .h2 { font: 600 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #e6f1fb; letter-spacing: -.1px; }
   </style>
-  <rect x="0" y="0" width="1200" height="266" rx="18" fill="#161512"/><rect x="0" y="0" width="1200" height="266" rx="18" fill="url(#sheen)"/><rect x="0.5" y="0.5" width="1199" height="265" rx="18" fill="none" stroke="#ece4d4" stroke-opacity=".09"/>
+  <rect x="0" y="0" width="1200" height="266" rx="18" fill="#0f1f35"/><rect x="0" y="0" width="1200" height="266" rx="18" fill="url(#sheen)"/><rect x="0.5" y="0.5" width="1199" height="265" rx="18" fill="none" stroke="#dbeafe" stroke-opacity=".09"/>
   <text x="32" y="48" class="lbl">LANGUAGES · SHARE OF COMMITS</text>
   <text x="1168" y="48" class="lbl" text-anchor="end">INCL. PRIVATE REPOS</text>
   <g opacity="0" transform="translate(0 10)"><animate attributeName="opacity" values="0;1" dur=".6s" begin="0.20s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 10;0 0" dur=".7s" begin="0.20s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/>
-      <text x="32.0" y="98" style="font: 500 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#ece4d4">Python</text>
-      <text x="576.0" y="98" text-anchor="end" style="font: 500 13px 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" fill="#b9b0a2">69.5%</text>
-      <rect x="32.0" y="110" width="544.0" height="4" rx="2" fill="#ece4d4" fill-opacity=".07"/>
+      <text x="32.0" y="98" style="font: 500 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6f1fb">Python</text>
+      <text x="576.0" y="98" text-anchor="end" style="font: 500 13px 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" fill="#b4c6d8">69.5%</text>
+      <rect x="32.0" y="110" width="544.0" height="4" rx="2" fill="#dbeafe" fill-opacity=".07"/>
       <rect x="32.0" y="110" width="0" height="4" rx="2" fill="#7dd3fc">
         <animate attributeName="width" values="0;544.0" dur="1.2s" begin="0.35s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/></rect></g>
   <g opacity="0" transform="translate(0 10)"><animate attributeName="opacity" values="0;1" dur=".6s" begin="0.30s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 10;0 0" dur=".7s" begin="0.30s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/>
-      <text x="32.0" y="150" style="font: 500 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#ece4d4">HCL</text>
-      <text x="576.0" y="150" text-anchor="end" style="font: 500 13px 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" fill="#b9b0a2">16.4%</text>
-      <rect x="32.0" y="162" width="544.0" height="4" rx="2" fill="#ece4d4" fill-opacity=".07"/>
+      <text x="32.0" y="150" style="font: 500 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6f1fb">HCL</text>
+      <text x="576.0" y="150" text-anchor="end" style="font: 500 13px 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" fill="#b4c6d8">16.4%</text>
+      <rect x="32.0" y="162" width="544.0" height="4" rx="2" fill="#dbeafe" fill-opacity=".07"/>
       <rect x="32.0" y="162" width="0" height="4" rx="2" fill="#7dd3fc">
         <animate attributeName="width" values="0;128.4" dur="1.2s" begin="0.45s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/></rect></g>
   <g opacity="0" transform="translate(0 10)"><animate attributeName="opacity" values="0;1" dur=".6s" begin="0.40s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 10;0 0" dur=".7s" begin="0.40s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/>
-      <text x="32.0" y="202" style="font: 500 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#ece4d4">Shell</text>
-      <text x="576.0" y="202" text-anchor="end" style="font: 500 13px 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" fill="#b9b0a2">9.1%</text>
-      <rect x="32.0" y="214" width="544.0" height="4" rx="2" fill="#ece4d4" fill-opacity=".07"/>
+      <text x="32.0" y="202" style="font: 500 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6f1fb">Shell</text>
+      <text x="576.0" y="202" text-anchor="end" style="font: 500 13px 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" fill="#b4c6d8">9.1%</text>
+      <rect x="32.0" y="214" width="544.0" height="4" rx="2" fill="#dbeafe" fill-opacity=".07"/>
       <rect x="32.0" y="214" width="0" height="4" rx="2" fill="#7dd3fc">
         <animate attributeName="width" values="0;71.2" dur="1.2s" begin="0.55s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/></rect></g>
   <g opacity="0" transform="translate(0 10)"><animate attributeName="opacity" values="0;1" dur=".6s" begin="0.50s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 10;0 0" dur=".7s" begin="0.50s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/>
-      <text x="624.0" y="98" style="font: 500 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#ece4d4">Go</text>
-      <text x="1168.0" y="98" text-anchor="end" style="font: 500 13px 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" fill="#b9b0a2">2.8%</text>
-      <rect x="624.0" y="110" width="544.0" height="4" rx="2" fill="#ece4d4" fill-opacity=".07"/>
+      <text x="624.0" y="98" style="font: 500 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6f1fb">Go</text>
+      <text x="1168.0" y="98" text-anchor="end" style="font: 500 13px 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" fill="#b4c6d8">2.8%</text>
+      <rect x="624.0" y="110" width="544.0" height="4" rx="2" fill="#dbeafe" fill-opacity=".07"/>
       <rect x="624.0" y="110" width="0" height="4" rx="2" fill="#7dd3fc">
         <animate attributeName="width" values="0;21.9" dur="1.2s" begin="0.65s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/></rect></g>
   <g opacity="0" transform="translate(0 10)"><animate attributeName="opacity" values="0;1" dur=".6s" begin="0.60s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 10;0 0" dur=".7s" begin="0.60s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/>
-      <text x="624.0" y="150" style="font: 500 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#ece4d4">TypeScript</text>
-      <text x="1168.0" y="150" text-anchor="end" style="font: 500 13px 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" fill="#b9b0a2">1.1%</text>
-      <rect x="624.0" y="162" width="544.0" height="4" rx="2" fill="#ece4d4" fill-opacity=".07"/>
+      <text x="624.0" y="150" style="font: 500 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6f1fb">TypeScript</text>
+      <text x="1168.0" y="150" text-anchor="end" style="font: 500 13px 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" fill="#b4c6d8">1.1%</text>
+      <rect x="624.0" y="162" width="544.0" height="4" rx="2" fill="#dbeafe" fill-opacity=".07"/>
       <rect x="624.0" y="162" width="0" height="4" rx="2" fill="#7dd3fc">
         <animate attributeName="width" values="0;8.6" dur="1.2s" begin="0.75s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/></rect></g>
   <g opacity="0" transform="translate(0 10)"><animate attributeName="opacity" values="0;1" dur=".6s" begin="0.70s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 10;0 0" dur=".7s" begin="0.70s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/>
-      <text x="624.0" y="202" style="font: 500 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#ece4d4">HTML</text>
-      <text x="1168.0" y="202" text-anchor="end" style="font: 500 13px 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" fill="#b9b0a2">0.6%</text>
-      <rect x="624.0" y="214" width="544.0" height="4" rx="2" fill="#ece4d4" fill-opacity=".07"/>
+      <text x="624.0" y="202" style="font: 500 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6f1fb">HTML</text>
+      <text x="1168.0" y="202" text-anchor="end" style="font: 500 13px 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" fill="#b4c6d8">0.6%</text>
+      <rect x="624.0" y="214" width="544.0" height="4" rx="2" fill="#dbeafe" fill-opacity=".07"/>
       <rect x="624.0" y="214" width="0" height="4" rx="2" fill="#7dd3fc">
         <animate attributeName="width" values="0;4.7" dur="1.2s" begin="0.85s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/></rect></g>
 </svg>
