@@ -21,10 +21,10 @@
         <animate attributeName="width" values="0;544.0" dur="1.2s" begin="0.35s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/></rect></g>
   <g opacity="0" transform="translate(0 10)"><animate attributeName="opacity" values="0;1" dur=".6s" begin="0.30s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 10;0 0" dur=".7s" begin="0.30s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/>
       <text x="32.0" y="150" style="font: 500 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6f1fb">HCL</text>
-      <text x="576.0" y="150" text-anchor="end" style="font: 500 13px 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" fill="#b4c6d8">16.3%</text>
+      <text x="576.0" y="150" text-anchor="end" style="font: 500 13px 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" fill="#b4c6d8">16.4%</text>
       <rect x="32.0" y="162" width="544.0" height="4" rx="2" fill="#dbeafe" fill-opacity=".07"/>
       <rect x="32.0" y="162" width="0" height="4" rx="2" fill="#7dd3fc">
-        <animate attributeName="width" values="0;127.0" dur="1.2s" begin="0.45s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/></rect></g>
+        <animate attributeName="width" values="0;127.8" dur="1.2s" begin="0.45s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/></rect></g>
   <g opacity="0" transform="translate(0 10)"><animate attributeName="opacity" values="0;1" dur=".6s" begin="0.40s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 10;0 0" dur=".7s" begin="0.40s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/>
       <text x="32.0" y="202" style="font: 500 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6f1fb">Shell</text>
       <text x="576.0" y="202" text-anchor="end" style="font: 500 13px 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" fill="#b4c6d8">8.7%</text>
