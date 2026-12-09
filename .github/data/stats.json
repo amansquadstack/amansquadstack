@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-08",
-  "contributions": 2068,
-  "commits": 1406,
-  "prs": 544,
-  "reviews": 105,
+  "updated": "2026-12-09",
+  "contributions": 2112,
+  "commits": 1433,
+  "prs": 550,
+  "reviews": 116,
   "issues": 10,
   "repos": 26,
-  "current_streak": 2,
+  "current_streak": 3,
   "longest_streak": 13,
   "weekly": [
     0,
@@ -60,34 +60,34 @@
     111,
     83,
     77,
-    114,
-    30
+    123,
+    65
   ],
   "languages": [
     {
       "name": "Python",
       "color": "#3572A5",
-      "pct": 69.8
+      "pct": 70.3
     },
     {
       "name": "HCL",
       "color": "#844FBA",
-      "pct": 16.4
+      "pct": 15.7
     },
     {
       "name": "Shell",
       "color": "#89e051",
-      "pct": 8.7
+      "pct": 8.1
     },
     {
       "name": "Go",
       "color": "#00ADD8",
-      "pct": 3.0
+      "pct": 3.8
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "pct": 1.1
+      "pct": 1.0
     },
     {
       "name": "HTML",
@@ -95,5 +95,5 @@
       "pct": 0.5
     }
   ],
-  "views": 353
+  "views": 359
 }
